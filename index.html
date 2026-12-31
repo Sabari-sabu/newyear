@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#170912">
+  <meta name="description" content="A romantic New Year 2027 surprise.">
+  <title>Our Little Universe — Happy New Year 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="ambient" id="ambient" aria-hidden="true"></div>
+
+  <main id="experience">
+    <section class="scene active" id="scene-1" data-scene="1" aria-label="The surprise envelope">
+      <div class="scene-inner envelope-layout">
+        <p class="eyebrow">One little surprise, just for you</p>
+        <h1>Hey Fathima M., I Have a<br><em>Little Surprise!</em></h1>
+        <p class="intro">Before we welcome 2027, there is something I want you to see.</p>
+
+        <div class="envelope-wrap">
+          <div class="letter-preview" aria-hidden="true">
+            <div class="letter-line"></div>
+            <div class="letter-line short"></div>
+            <span>♡</span>
+          </div>
+          <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the surprise envelope">
+            <div class="envelope-back"></div>
+            <div class="envelope-letter"></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="seal"><span>♡</span></div>
+          </div>
+        </div>
+
+        <button class="primary-button" id="open-envelope">Open Your Surprise ♡</button>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-2" data-scene="2" aria-label="New Year welcome">
+      <div class="scene-inner welcome-layout">
+        <p class="eyebrow">A new chapter begins</p>
+        <h1>Happy New Year</h1>
+        <div class="year" aria-label="2027">2027</div>
+        <blockquote>
+          “365 new days, 365 new chances, and countless beautiful moments waiting to happen.”
+        </blockquote>
+        <p class="welcome-copy">Here's to another year of happiness, laughter, dreams, and our little journey.</p>
+        <button class="primary-button" id="go-memories">Let's Relive Our Memories <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-3" data-scene="3" aria-label="Our photo memory journey">
+      <div class="scene-inner memory-layout">
+        <div class="memory-meta">
+          <p class="eyebrow" id="memory-kicker">Our story, in little moments</p>
+          <p class="memory-count" id="memory-count">Memory 1 of 9</p>
+        </div>
+        <div class="memory-card" id="memory-card">
+          <div class="polaroid-shell">
+            <div class="photo-frame">
+              <img id="memory-image" alt="">
+              <div class="photo-placeholder" id="photo-placeholder" hidden>
+                <span>♡</span>
+                <strong>Photo not found</strong>
+                <small id="missing-name"></small>
+              </div>
+              <div class="sparkles" aria-hidden="true"></div>
+            </div>
+          </div>
+          <article class="memory-copy">
+            <p class="memory-number" id="memory-number">01</p>
+            <h2 id="memory-heading">Every Beautiful Story Starts Somewhere</h2>
+            <p id="memory-quote">Who knew that one random meeting in Free Fire would become the beginning of such a beautiful journey? Sometimes the best things in life start unexpectedly.</p>
+          </article>
+        </div>
+        <div class="memory-controls">
+          <button class="circle-button" id="previous-memory" aria-label="Previous memory">←</button>
+          <p id="swipe-note">Swipe to discover our next memory →</p>
+          <button class="circle-button" id="next-memory" aria-label="Next memory">→</button>
+        </div>
+        <div class="progress-dots" id="progress-dots" aria-label="Memory progress"></div>
+        <nav class="feature-links" aria-label="More ways to explore our story">
+          <button class="text-link" data-scene-target="7">Open the scrapbook</button>
+          <button class="text-link" data-scene-target="8">See our timeline</button>
+          <button class="text-link" data-scene-target="9">Find a little love note</button>
+        </nav>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-4" data-scene="4" aria-label="Special surprise">
+      <div class="scene-inner gift-layout">
+        <p class="eyebrow">You saved the best part for last</p>
+        <h1>There's Something<br><em>Special Waiting For You.</em></h1>
+        <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open your little gift">
+          <div class="gift-lid"><span></span></div>
+          <div class="gift-ribbon ribbon-v"></div>
+          <div class="gift-ribbon ribbon-h"></div>
+          <div class="gift-bow bow-left"></div>
+          <div class="gift-bow bow-right"></div>
+          <div class="gift-box"></div>
+        </div>
+        <button class="primary-button" id="open-gift">Open Your Little Gift <span>♡</span></button>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-5" data-scene="5" aria-label="One little question">
+      <div class="scene-inner question-layout">
+        <p class="eyebrow">Just one little question</p>
+        <h1>Let's Play a Little Game!</h1>
+        <p class="question">Are you ready to make more beautiful memories in 2027?</p>
+        <div class="question-cards" id="question-cards">
+          <button class="question-card" aria-expanded="false">
+            <span>Remember how we first met?</span>
+            <small>A Free Fire match turned into a friendship I'm grateful for.</small>
+          </button>
+          <button class="question-card" aria-expanded="false">
+            <span>Can you believe it's been 1.5 years?</span>
+            <small>A year and a half of little moments—and still plenty more to discover.</small>
+          </button>
+          <button class="question-card" aria-expanded="false">
+            <span>Ready for more memories in 2027?</span>
+            <small>Always. May the new year bring us kind days and good stories.</small>
+          </button>
+          <button class="question-card" aria-expanded="false">
+            <span>Should we make this year even more special?</span>
+            <small>Let's fill it with laughter, thoughtful moments, and lots to celebrate.</small>
+          </button>
+        </div>
+        <div class="answer-buttons">
+          <button class="primary-button" data-answer="Of Course">Of Course ♡</button>
+          <button class="outline-button" data-answer="Always">Always!</button>
+        </div>
+        <p class="answer-message" id="answer-message" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-6" data-scene="6" aria-label="Final New Year celebration">
+      <div class="scene-inner final-layout">
+        <p class="eyebrow">The midnight wish</p>
+        <h1>One Last Thing<br><em>Before You Go...</em></h1>
+        <p class="final-message">Thank you for being a beautiful part of my journey. I hope this new year gives you everything your heart has been wishing for.</p>
+        <p class="final-message">May we continue creating memories, laughing at random things, sharing conversations, and making our journey even more beautiful. Here's to our next chapter.</p>
+        <div class="final-year">2027</div>
+        <h2>Happy New Year 2027,<br>Fathima M.!</h2>
+        <p class="possibilities">With love, and a wish for all the good things ahead.</p>
+        <div class="final-actions">
+          <button class="primary-button" id="replay-journey">Start Our Story Again ♡</button>
+          <button class="icon-button" id="replay-fireworks" aria-label="Replay fireworks">✦</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-7" data-scene="7" aria-label="Memory scrapbook gallery">
+      <div class="scene-inner gallery-layout">
+        <p class="eyebrow">Nine little windows into our story</p>
+        <h1>A Scrapbook <em>of Us</em></h1>
+        <p class="section-intro">Tap any photograph to see it up close and read its little story.</p>
+        <div class="gallery-grid" id="gallery-grid" aria-label="Photo memories"></div>
+        <div class="section-links">
+          <button class="outline-button" data-scene-target="3">Back to the memories</button>
+          <button class="outline-button" data-scene-target="8">Our timeline</button>
+          <button class="outline-button" data-scene-target="9">A little love note</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-8" data-scene="8" aria-label="Our journey timeline">
+      <div class="scene-inner timeline-layout">
+        <p class="eyebrow">A story still unfolding</p>
+        <h1>From One Game to<br><em>a Beautiful Journey</em></h1>
+        <ol class="timeline-list" id="journey-timeline"></ol>
+        <div class="section-links">
+          <button class="outline-button" data-scene-target="3">Back to the memories</button>
+          <button class="outline-button" data-scene-target="7">Open the scrapbook</button>
+          <button class="outline-button" data-scene-target="9">A little love note</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-9" data-scene="9" aria-label="Random love notes">
+      <div class="scene-inner notes-layout">
+        <p class="eyebrow">A tiny note, picked just for you</p>
+        <h1>Little Words,<br><em>Lots of Heart</em></h1>
+        <div class="note-card" id="note-card" aria-live="polite">
+          <span class="note-seal" aria-hidden="true">♡</span>
+          <p id="love-note-text">There is a little note waiting just for you.</p>
+          <span class="note-signature">— with love</span>
+        </div>
+        <button class="primary-button" id="new-love-note">Open a Little Love Note ♡</button>
+        <div class="section-links">
+          <button class="outline-button" data-scene-target="3">Back to the memories</button>
+          <button class="outline-button" data-scene-target="7">Open the scrapbook</button>
+          <button class="outline-button" data-scene-target="8">Our timeline</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop gallery-backdrop" id="gallery-viewer" role="dialog" aria-modal="true" aria-labelledby="gallery-title" hidden>
+    <div class="gallery-viewer">
+      <button class="modal-close" id="close-gallery" aria-label="Close photograph">×</button>
+      <button class="viewer-arrow viewer-previous" id="gallery-previous" aria-label="Previous photograph">←</button>
+      <figure class="viewer-figure">
+        <img id="viewer-image" alt="">
+        <figcaption>
+          <p class="memory-number" id="viewer-number"></p>
+          <h2 id="gallery-title"></h2>
+          <p id="viewer-description"></p>
+          <blockquote id="viewer-quote"></blockquote>
+        </figcaption>
+      </figure>
+      <button class="viewer-arrow viewer-next" id="gallery-next" aria-label="Next photograph">→</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="letter-modal" role="dialog" aria-modal="true" aria-labelledby="letter-title" hidden>
+    <article class="letter-modal">
+      <button class="modal-close" id="close-modal" aria-label="Close letter">×</button>
+      <p class="eyebrow">A letter for you</p>
+      <h2 id="letter-title">Hey, Fathima M.!</h2>
+      <div class="letter-body">
+        <p>I don't know how to describe how beautiful this unexpected journey has been.</p>
+        <p>We started as two people meeting through a game, and now we have one and a half years of memories.</p>
+        <p>I genuinely hope 2027 brings you happiness, confidence, success, peace, and everything you have been working towards.</p>
+        <p>Never stop smiling. Never stop dreaming. And never forget how special you are.</p>
+        <p>Let's make more beautiful memories.</p>
+        <p class="signoff">Happy New Year 2027!</p>
+      </div>
+      <button class="primary-button" id="smile-button">That Made Me Smile ♡</button>
+    </article>
+  </div>
+
+  <div class="modal-backdrop secret-backdrop" id="secret-modal" role="dialog" aria-modal="true" aria-labelledby="secret-title" hidden>
+    <article class="secret-card">
+      <button class="modal-close" id="close-secret" aria-label="Close secret note">×</button>
+      <p class="eyebrow" id="secret-title">Psst... One little reminder.</p>
+      <p>You deserve happiness, beautiful opportunities, peaceful days, and all the good things life has to offer. Never forget that.</p>
+      <span aria-hidden="true">♡</span>
+    </article>
+  </div>
+
+  <button class="secret-button" id="secret-button" aria-label="A hidden little surprise" title="A hidden little surprise">♡</button>
+  <button class="music-button" id="music-button" aria-label="Play background music" title="Play background music">
+    <span class="music-icon">♫</span>
+  </button>
+  <button class="mute-button" id="mute-button" aria-label="Mute music" title="Mute music">◖</button>
+  <audio id="background-music" loop preload="none"></audio>
+
+  <script src="js/photo-manifest.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
